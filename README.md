@@ -30,18 +30,6 @@ This account exists as a working notebook, not a portfolio. Most of what's here 
 
 ---
 
-<div align="center">
-
-### Activity
-
-<img src="https://streak-stats.demolab.com?user=hyperion-institute&theme=tokyonight&hide_border=true" width="60%" alt="GitHub Streak Stats"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hyperion-institute&theme=tokyo-night&hide_border=true" width="90%" alt="GitHub Activity Graph"/>
-
-</div>
-
----
-
 ## Note
 
 This space reflects a method more than a mission: observe, question, test, revise, and repeat.
